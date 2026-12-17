@@ -7,14 +7,14 @@ Personal portfolio of Arslan Riaz, a full-stack developer in Multan, Pakistan. P
 ![Portfolio preview](assets/sales-insights.png)
 
 ## What's on the site
-- Hero with availability status, quick links and headline numbers (22 Upwork projects, 5.0/5 client rating, 3 merged PRs, 5 open PRs)
+- Hero with availability status, quick links and headline numbers (22 Upwork projects, 5.0/5 client rating, 4 merged PRs, 4 open PRs)
 - Five selected projects with screenshots, tech tags, test counts, demos and source links:
   - **Sales Insights**: sales CSV to cleaned data, KPIs, customer segments and a forecast (Django, pandas) — 13 automated tests
   - **TaskFlow**: kanban task manager with accounts, a REST API, tests and CI (Django, PostgreSQL) — 12 automated tests
   - **HF Trend Tracker**: daily Hugging Face trends dashboard, open history dataset (32,400 rows, 489 downloads) and MCP server — 5 tests
   - **AskMyDocs**: offline document question answering with traceable citations (Django, BM25) — 47 automated tests
   - **Dataset Doctor**: dataset profiling, quality score, outlier detection, imputation and cleaned CSV / HTML reports (Python, pandas, Plotly, Gradio) — 5 tests
-- **Open Source** section: three merged pull requests (galaxy-io/filament #968, canonical/kafka-operator #633, apache/iceberg-python #4653) and five open PRs (canonical/operator #3044, canonical/kafka-operator #630, meltano/meltano #10482, Gradient-DS/warren #58, cat-imaging/LION #440)
+- **Open Source** section: four merged pull requests (Gradient-DS/warren #58, galaxy-io/filament #968, canonical/kafka-operator #633, apache/iceberg-python #4653) and four open PRs (canonical/operator #3044, canonical/kafka-operator #630, meltano/meltano #10482, cat-imaging/LION #440)
 - **Experience** timeline: Upwork freelance work (2021 – present), WANtech Solutions (contract), Appstown and PAFLA volunteer work
 - Six skills boxes, six credential cards with verification links (IBM, Google, AWS Educate, Kaggle, DigiSkills, Kaggle Learn)
 - Working process, about, FAQ with an open-source answer, and contact links (email, LinkedIn, GitHub, Upwork, Kaggle)
